@@ -56,11 +56,6 @@ header {
     align-items: center;
 }
 
-video{
-    display: flex;
-   flex: 1;
-}
-
 .footer {
     background: #312e81;
     color: #e0e7ff;
@@ -80,4 +75,5 @@ video{
         min-width: auto;
     }
     
+
 }
